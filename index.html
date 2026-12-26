@@ -3,52 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farhana - My Portfolio</title>
+<title>Farhana Rahman Mahanaj | Portfolio</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-  <h2>Farhana Rahman Mahanaj</h2>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
+  <a class="logo" href="#">Farhana<span>.</span></a>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
-<section id="home" class="home">
-  <h1>Hello, I am Farhana</h1>
-  <p>I am learning Web Design. This is my first website made with HTML and CSS.</p>
-  <a class="btn" href="#about">About Me</a>
+<section id="home" class="hero">
+  <div>
+    <p class="small">Hello, I am</p>
+    <h1>Farhana Rahman Mahanaj</h1>
+    <h3>Web Designer</h3>
+    <p>I design simple and responsive websites with HTML, CSS and JavaScript.</p>
+    <a class="btn" href="#projects">See My Work</a>
+    <a class="btn light" href="#contact">Contact Me</a>
+  </div>
+  <div class="photo">F</div>
 </section>
 
 <section id="about">
   <h2>About Me</h2>
-  <p>I live in Faridpur, Bangladesh. I am a student of Faridpur IT Institute. I like designing websites and learning new things.</p>
+  <p>I am from Faridpur, Bangladesh and I am learning web design at Faridpur IT Institute. I have 2 years of experience and I worked with 25 clients.</p>
+  <div class="numbers">
+    <div><h3>2+</h3><p>Years Experience</p></div>
+    <div><h3>25+</h3><p>Clients</p></div>
+    <div><h3>5+</h3><p>Skills</p></div>
+  </div>
 </section>
 
 <section id="skills">
   <h2>My Skills</h2>
-  <ul>
-    <li>HTML</li>
-    <li>CSS</li>
-    <li>JavaScript (learning)</li>
-    <li>Figma</li>
-    <li>WordPress</li>
-  </ul>
+  <div class="skill"><p>HTML <span>90%</span></p><div class="bar"><div style="width:90%"></div></div></div>
+  <div class="skill"><p>CSS <span>85%</span></p><div class="bar"><div style="width:85%"></div></div></div>
+  <div class="skill"><p>JavaScript <span>65%</span></p><div class="bar"><div style="width:65%"></div></div></div>
+  <div class="skill"><p>Figma <span>80%</span></p><div class="bar"><div style="width:80%"></div></div></div>
+  <div class="skill"><p>WordPress <span>75%</span></p><div class="bar"><div style="width:75%"></div></div></div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="cards">
+    <div class="card"><h3>Ludo Game UI</h3><p>Game UI design and development project.</p></div>
+    <div class="card"><h3>Restaurant Website</h3><p>A simple restaurant website with menu section.</p></div>
+    <div class="card"><h3>Portfolio Website</h3><p>Creative portfolio website concept designed in Figma.</p></div>
+    <div class="card"><h3>Cyber Tech Blog</h3><p>Technology blog about AI and online safety.</p></div>
+  </div>
 </section>
 
 <section id="contact">
-  <h2>Contact</h2>
+  <h2>Contact Me</h2>
   <p>Email: farhanarahmanmahanaj411@gmail.com</p>
   <p>Phone: 01898433923</p>
+  
 </section>
 
-<footer>
-  <p>Made by Farhana © 2026</p>
-</footer>
-
+<footer><p>Made by Farhana © 2026</p></footer>
 </body>
 </html>
